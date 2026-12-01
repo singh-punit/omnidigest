@@ -18,7 +18,7 @@
 - **Editorial Dual-Theme System (MANDATORY)**: Porcelain (Light Mode) and Obsidian (Dark Mode) MUST be supported and toggled via `#btn-theme-toggle` / <kbd>T</kbd>.
 - **Local AI Attribution, Living Status Dot & Robot Icon Ban (MANDATORY)**:
   - Robot emojis/icons (`🤖`) are STRICTLY BANNED.
-  - MUST display `✦ Qwen 2.5 (1.5B) · Local` with clean spark standard.
+  - MUST display `✦ Qwen3 (4B) · Local` with clean spark standard.
   - AI attribution badges MUST include an animated pulsing emerald status indicator (`.ai-pulse-dot`).
 - **Static Asset Cache-Busting & Zero-Stale Invariant (MANDATORY)**: All static asset references (`app.js`, `style.css`) MUST include version query parameters. Code changes MUST be synced directly to `/srv/omnidigest/` on `192.168.0.65` with container restart.
 - **ESC Key Handling (MANDATORY)**: Pressing ESC MUST close all modal overlays and side drawers.

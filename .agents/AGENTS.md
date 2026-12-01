@@ -23,4 +23,4 @@ ALWAYS sanitize and repair SLM outputs with `repair_json_string`, `extract_field
 - ESC: closes all modals and drawers.
 
 ## R6 Attribution & Cache Invalidation
-Robot emojis (`🤖`) STRICTLY BANNED. MUST display `✦ Qwen 2.5 (1.5B) · Local` with animated emerald pulse dot (`.ai-pulse-dot`). All static assets (`app.js`, `style.css`) MUST have version query params. Sync directly to `/srv/omnidigest/` on `192.168.0.65` with restart.
+Robot emojis (`🤖`) STRICTLY BANNED. MUST display `✦ Qwen3 (4B) · Local` with animated emerald pulse dot (`.ai-pulse-dot`). All static assets (`app.js`, `style.css`) MUST have version query params. Sync directly to `/srv/omnidigest/` on `192.168.0.65` with restart.

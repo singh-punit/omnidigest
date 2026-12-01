@@ -334,7 +334,7 @@ async def run_digest_pipeline(custom_prompt: str = "", voice: str = "en-US-Chris
                     
             logger.info(f"Crawled {len(articles)} articles across {len(feeds)} sources")
 
-            set_pipeline_state("synthesizing", "Synthesizing executive briefing with local SLM Qwen 2.5 (1.5B)...", 48, task_id=timestamp_id)
+            set_pipeline_state("synthesizing", "Synthesizing executive briefing with local SLM Qwen3 (4B)...", 48, task_id=timestamp_id)
             markdown_report, audio_script, highlights = await synthesize_digest(articles, custom_prompt, client=shared_client)
             
             # Generate MP3
@@ -350,7 +350,7 @@ async def run_digest_pipeline(custom_prompt: str = "", voice: str = "en-US-Chris
             digest_entry = {
                 "id": timestamp_id,
                 "date": display_date,
-                "model_used": "Qwen 2.5 (1.5B) [Local SLM]",
+                "model_used": "Qwen3 (4B) [Local SLM]",
                 "articles_count": len(articles),
                 "highlights": highlights,
                 "markdown_report": markdown_report,
@@ -397,7 +397,7 @@ async def health():
         "status": "ok",
         "service": "omnidigest",
         "version": "2.5.0",
-        "llm_model": "Qwen 2.5 (1.5B)",
+        "llm_model": "Qwen3 (4B)",
         "llm_endpoint": LLM_API_BASE,
         "scheduler": scheduler_state,
         "pipeline": pipeline_state
@@ -408,7 +408,7 @@ async def get_info():
     return {
         "service": "OmniDigest",
         "version": "2.5.0",
-        "llm_model": "Qwen 2.5 (1.5B)",
+        "llm_model": "Qwen3 (4B)",
         "llm_type": "Local SLM",
         "llm_endpoint": LLM_API_BASE,
         "tts_engine": "Edge Neural TTS (Christopher Studio Voice)",

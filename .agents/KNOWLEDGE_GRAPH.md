@@ -1,7 +1,7 @@
 <!-- Architecture index. Read on-demand, not auto-loaded. -->
 ## Core Architecture
 - **Project**: OmniDigest
-- **Tech Stack**: Python 3.12, FastAPI, Uvicorn, Edge Neural TTS, Qwen 2.5 (1.5B) [Local SLM]
+- **Tech Stack**: Python 3.12, FastAPI, Uvicorn, Edge Neural TTS, Qwen3 (4B) [Local SLM]
 - **Port Mapping**: `20253:8080` (Direct bypass) | Traefik routing: `20203`
 ## Key Paths & Components
 - **Backend API**: `app/main.py` (FastAPI, Pipeline State Machine, Scheduler FSM, Disk Flusher)

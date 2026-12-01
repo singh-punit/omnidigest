@@ -128,5 +128,5 @@ def test_frontend_fsm_static_invariants():
     assert "data-theme" in content
 
     # Anti-slop branding requirement
-    assert "✦ Qwen 2.5 (1.5B) · Local" in content
+    assert "✦ Qwen3 (4B) · Local" in content
     assert "ai-pulse-dot" in content

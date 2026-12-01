@@ -403,7 +403,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function enforceCleanBranding() {
     if (D.aiModelBadge) {
-      D.aiModelBadge.innerHTML = '<span class="ai-pulse-dot"></span>✦ Qwen 2.5 (1.5B) · Local';
+      D.aiModelBadge.innerHTML = '<span class="ai-pulse-dot"></span>✦ Qwen3 (4B) · Local';
     }
     document.querySelectorAll('.ai-tag, .tag-model, #ai-model-badge, #brief-model-tag, .chip').forEach(el => {
       if (el.textContent && el.textContent.includes('🤖')) {
@@ -781,7 +781,7 @@ document.addEventListener('DOMContentLoaded', () => {
     try {
       navigator.mediaSession.metadata = new MediaMetadata({
         title: digest.custom_prompt || 'OmniDigest Daily Intelligence Briefing',
-        artist: 'OmniDigest · Qwen 2.5 (1.5B) Local',
+        artist: 'OmniDigest · Qwen3 (4B) Local',
         album: dateStr || digest.date || 'Homelab Audio',
         artwork: [
           { src: '/static/omnidigest.svg', sizes: '192x192', type: 'image/svg+xml' },
@@ -1033,7 +1033,7 @@ document.addEventListener('DOMContentLoaded', () => {
           </div>
           <div class="arch-date">${escapeHtml(dateStr)} ${item.pinned ? '★' : ''}</div>
           <div class="arch-prompt">${escapeHtml(item.custom_prompt || 'Daily Autonomous Digest')}</div>
-          <div class="arch-meta"><span>${item.articles_count || 0} articles</span> · <span>${item.model_used || 'Qwen 2.5'}</span></div>
+          <div class="arch-meta"><span>${item.articles_count || 0} articles</span> · <span>${item.model_used || 'Qwen3 4B'}</span></div>
         </div>
       `;
     }).join('') || '<p class="placeholder">No archived briefings found.</p>';
@@ -1229,7 +1229,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const stepTimer1 = setTimeout(() => {
       if (PipelineMachine.isBusy()) {
-        PipelineMachine.setState(FSM_STATES.PIPELINE.SYNTHESIZING, 48, '✦ Synthesizing with Qwen 2.5 (1.5B)...');
+        PipelineMachine.setState(FSM_STATES.PIPELINE.SYNTHESIZING, 48, '✦ Synthesizing with Qwen3 (4B)...');
       }
     }, 2800);
 
@@ -1278,7 +1278,7 @@ document.addEventListener('DOMContentLoaded', () => {
     {
       id: 'cmd-generate',
       title: 'Synthesize Executive Briefing',
-      desc: 'Crawl all feeds, synthesize with local Qwen 2.5 SLM & render audio',
+      desc: 'Crawl all feeds, synthesize with local Qwen3 4B SLM & render audio',
       icon: '✦',
       shortcut: '↵',
       action: () => {

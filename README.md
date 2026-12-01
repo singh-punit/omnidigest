@@ -1,7 +1,7 @@
 # OmniDigest 🎙️
 **Autonomous Homelab Intelligence & Neural Audio Briefing Engine**
 
-OmniDigest autonomously crawls top tech, AI research (arXiv), cyber security, finance, and infrastructure feeds, synthesizes multi-source news into an executive briefing using local SLMs (`Qwen 2.5 1.5B`), generates broadcast-grade spoken audio podcasts using Edge Neural TTS, and delivers instant audio links straight to your phone via Ntfy.
+OmniDigest autonomously crawls top tech, AI research (arXiv), cyber security, finance, and infrastructure feeds, synthesizes multi-source news into an executive briefing using local SLMs (`Qwen3-4B-Instruct-2507`), generates broadcast-grade spoken audio podcasts using Edge Neural TTS, and delivers instant audio links straight to your phone via Ntfy.
 
 ---
 
